@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Once the site has an address, add a sitemap line here, for example:
-# Sitemap: https://achuza-glilit.co.il/sitemap.xml
+# Sitemap: https://peak-suites.co.il/sitemap.xml
